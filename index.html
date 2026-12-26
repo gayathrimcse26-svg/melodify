@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melodify | Music Playlist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1>♫ Melodify</h1>
+        <p class="menu-title">MENU</p>
+        <a class="active" href="#">⌂ &nbsp; Home</a>
+        <a href="#playlist">♫ &nbsp; My Playlist</a>
+        <a href="#add-song">＋ &nbsp; Add Songs</a>
+        <div class="sidebar-bottom">Your music, your mood.</div>
+    </div>
+
+    <main>
+        <header>
+            <div>
+                <p class="subtitle">YOUR PERSONAL MUSIC SPACE</p>
+                <h2>Good music. Good mood.</h2>
+            </div>
+            <div class="profile">M</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <p>WELCOME TO MELODIFY</p>
+                <h1>Your music,<br>your playlist.</h1>
+                <a href="#playlist" class="hero-btn">Explore Playlist</a>
+            </div>
+            <div class="music-note">♫</div>
+        </section>
+
+        <section id="add-song" class="add-section">
+            <h2>Add a new song</h2>
+            <form id="songForm">
+                <input id="songName" type="text"
+                    placeholder="Song name" required>
+                <input id="artistName" type="text"
+                    placeholder="Artist name" required>
+                <button type="submit">+ Add Song</button>
+            </form>
+        </section>
+
+        <section id="playlist" class="playlist-section">
+            <h2>My Playlist</h2>
+            <p class="subtitle">Your favourite tracks in one place.</p>
+
+            <div class="table">
+                <div class="table-head">
+                    <span>#</span>
+                    <span>SONG</span>
+                    <span>ARTIST</span>
+                    <span>ACTION</span>
+                </div>
+                <div id="songList"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
